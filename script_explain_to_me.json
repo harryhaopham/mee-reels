@@ -1,0 +1,13 @@
+{
+ "output": "mee_reel_explain_to_me.mp4",
+ "logo": "assets/logo_white.png",
+ "music": true,
+ "scenes": [
+  {"type":"hook","dur":3.4,"kicker":"Bạn có hay nói","title":"câu này","highlight":"KHÔNG?","quote":"Can you explain me?","character":"assets/char_woman.png"},
+  {"type":"wrong","dur":4.6,"label":"NGHE LÀ BIẾT SAI","quote":"Please explain me this.","strike":"me","note":"Sau \"explain\" thường là việc cần giải thích","sub":"Vậy nói sao?"},
+  {"type":"options","dur":5.8,"title":"Nói vậy mới","highlight":"ĐÚNG","items":["Can you explain it to me?","Explain this to me.","Can you explain how?"],"note":"Người nghe đi sau \"to\""},
+  {"type":"compare","dur":6.0,"title":"Mẹo","highlight":"NHỚ NHANH","left":{"head":"explain","sub":"+ việc + to + người","ex":["explain it to me","explain the bill"]},"right":{"head":"tell","sub":"+ người + việc","ex":["tell me","tell me why"]},"note":"Tell me. Explain it to me."},
+  {"type":"quiz","dur":5.2,"title":"Thử","highlight":"1 CÂU","q":"Can you explain it ____?","options":["me","to me"],"answer":1,"reveal":2.8,"character":"assets/char_man.png"},
+  {"type":"cta","dur":4.6,"line1":"Luyện nói","highlight":"CÓ NGƯỜI SỬA","sub":"Skool Community và Group miễn phí của MEE","button":"LINK Ở CAPTION"}
+ ]
+}
