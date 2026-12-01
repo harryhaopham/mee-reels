@@ -19,3 +19,5 @@ Ghi chú lỗi đã gặp:
 - 17/11: `date` trong sandbox với TZ=Asia/Saigon vẫn in giờ UTC (không có tzdata). Tự cộng 7 tiếng; giờ thật lấy từ createdAt của Buffer. Sheet plan ghi 20h00 cho slot này, đã đổi thành 19h00 theo prompt.
 | 24/11/2026 | explain me → explain to me (đúng plan) | mee_reel_explain_to_me.mp4 | https://raw.githubusercontent.com/harryhaopham/mee-reels/main/mee_reel_explain_to_me.mp4 | 6b056f19970a3471309a5374 / scheduled 24/11 19:00 | https://docs.google.com/document/d/19XPXaXFs3oebO93DV3L-INBu3ZdJGPZ7zsYpbjAnW9I/edit (sheet hàng 34, No 33) |
 - 24/11: plan sheet ghi 20h00, đã đổi thành 19h00 theo prompt. Venv + font clone mất ~1 phút, render 34s; cả run xong trong ~5 phút.
+| 01/12/2026 | Can you borrow me → Can you lend me (đúng plan) | mee_reel_lend_me.mp4 | https://raw.githubusercontent.com/harryhaopham/mee-reels/main/mee_reel_lend_me.mp4 | 6b0ea99984130680c0a1f5d9 / scheduled 01/12 19:00 | https://docs.google.com/document/d/1KPQ0SlgzS9aYSTbwm4KXqFYYhh30mVTz9IlH6Q9IQXM/edit (sheet hàng 37, No 36) |
+- 01/12: plan sheet ghi 20h00, đã đổi thành 19h00 theo prompt. Hàng đợi Buffer tuần 30/11–06/12 trống, không có draft.
