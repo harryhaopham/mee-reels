@@ -1,0 +1,13 @@
+{
+ "output": "mee_reel_lend_me.mp4",
+ "logo": "assets/logo_white.png",
+ "music": true,
+ "scenes": [
+  {"type":"hook","dur":3.4,"kicker":"Bạn có hay nói","title":"câu này","highlight":"KHÔNG?","quote":"Can you borrow me $20?","character":"assets/char_woman.png"},
+  {"type":"wrong","dur":4.6,"label":"NGHE LÀ BIẾT SAI","quote":"Can you borrow me $20?","strike":"borrow","note":"\"borrow\" là mình đi mượn, không phải cho mượn","sub":"Vậy nói sao?"},
+  {"type":"options","dur":5.8,"title":"Nói vậy mới","highlight":"ĐÚNG","items":["Can you lend me $20?","Can I borrow $20?","Can I borrow your pen?"],"note":"Đổi chủ ngữ là đổi động từ"},
+  {"type":"compare","dur":6.0,"title":"Mẹo","highlight":"NHỚ NHANH","left":{"head":"lend","sub":"người CHO mượn","ex":["lend me $20","lend him a pen"]},"right":{"head":"borrow","sub":"mình ĐI mượn","ex":["borrow $20","borrow it from"]},"note":"Can I borrow it? Can you lend it?"},
+  {"type":"quiz","dur":5.2,"title":"Thử","highlight":"1 CÂU","q":"Can I ____ your car?","options":["lend","borrow"],"answer":1,"reveal":2.8,"character":"assets/char_man.png"},
+  {"type":"cta","dur":4.6,"line1":"Luyện nói","highlight":"CÓ NGƯỜI SỬA","sub":"Skool Community và Group miễn phí của MEE","button":"LINK Ở CAPTION"}
+ ]
+}
