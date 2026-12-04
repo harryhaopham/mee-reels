@@ -21,3 +21,5 @@ Ghi chú lỗi đã gặp:
 - 24/11: plan sheet ghi 20h00, đã đổi thành 19h00 theo prompt. Venv + font clone mất ~1 phút, render 34s; cả run xong trong ~5 phút.
 | 01/12/2026 | Can you borrow me → Can you lend me (đúng plan) | mee_reel_lend_me.mp4 | https://raw.githubusercontent.com/harryhaopham/mee-reels/main/mee_reel_lend_me.mp4 | 6b0ea99984130680c0a1f5d9 / scheduled 01/12 19:00 | https://docs.google.com/document/d/1KPQ0SlgzS9aYSTbwm4KXqFYYhh30mVTz9IlH6Q9IQXM/edit (sheet hàng 37, No 36) |
 - 01/12: plan sheet ghi 20h00, đã đổi thành 19h00 theo prompt. Hàng đợi Buffer tuần 30/11–06/12 trống, không có draft.
+| 04/12/2026 | I didn't went → I didn't go (đúng plan) | mee_reel_didnt_go.mp4 | https://raw.githubusercontent.com/harryhaopham/mee-reels/main/mee_reel_didnt_go.mp4 | 6b129eddd2344030d8d140b3 / scheduled 04/12 19:00 | https://docs.google.com/document/d/1qElhDMJpVE2KdJSdqmrkzQtGKe_yIxaw5A3_ahhlPlI/edit (sheet hàng 40, No 39) |
+- 04/12: lịch 6 bài/tuần, slot thứ 6. Plan sheet ghi 20h00, đã đổi thành 19h00. Ghi chú cảnh wrong dài >50 ký tự sẽ xuống 3 dòng; rút ngắn còn ~45 ký tự là 2 dòng.
