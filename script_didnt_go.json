@@ -1,0 +1,13 @@
+{
+ "output": "mee_reel_didnt_go.mp4",
+ "logo": "assets/logo_white.png",
+ "music": true,
+ "scenes": [
+  {"type":"hook","dur":3.4,"kicker":"Bạn có hay nói","title":"câu này","highlight":"KHÔNG?","quote":"I didn't went home.","character":"assets/char_woman.png"},
+  {"type":"wrong","dur":4.6,"label":"NGHE LÀ BIẾT SAI","quote":"I didn't went home.","strike":"went","note":"\"didn't\" đã là quá khứ, động từ sau giữ nguyên mẫu","sub":"Vậy nói sao?"},
+  {"type":"options","dur":5.8,"title":"Nói vậy mới","highlight":"ĐÚNG","items":["I didn't go home.","Did you eat yet?","She didn't call me."],"note":"Sau did/didn't: động từ nguyên mẫu"},
+  {"type":"compare","dur":6.0,"title":"Mẹo","highlight":"NHỚ NHANH","left":{"head":"có did","sub":"động từ nguyên mẫu","ex":["didn't go","did you eat"]},"right":{"head":"không did","sub":"chia quá khứ","ex":["I went","I ate"]},"note":"I went home. I didn't go out."},
+  {"type":"quiz","dur":5.2,"title":"Thử","highlight":"1 CÂU","q":"Did you ____ lunch?","options":["ate","eat"],"answer":1,"reveal":2.8,"character":"assets/char_man.png"},
+  {"type":"cta","dur":4.6,"line1":"Luyện nói","highlight":"CÓ NGƯỜI SỬA","sub":"Skool Community và Group miễn phí của MEE","button":"LINK Ở CAPTION"}
+ ]
+}
