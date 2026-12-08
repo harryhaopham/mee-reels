@@ -1,0 +1,13 @@
+{
+ "output": "mee_reel_waiting_for.mp4",
+ "logo": "assets/logo_white.png",
+ "music": true,
+ "scenes": [
+  {"type":"hook","dur":3.4,"kicker":"Bạn có hay nói","title":"câu này","highlight":"KHÔNG?","quote":"I'm waiting you.","character":"assets/char_woman.png"},
+  {"type":"wrong","dur":4.6,"label":"NGHE LÀ BIẾT SAI","quote":"I'm waiting you.","strike":"waiting you","note":"Chờ ai, chờ cái gì thì cần \"for\" sau wait","sub":"Vậy nói sao?"},
+  {"type":"options","dur":5.8,"title":"Nói vậy mới","highlight":"ĐÚNG","items":["I'm waiting for you.","Wait for me!","I'm waiting for the bus."],"note":"wait for + người/vật mình chờ"},
+  {"type":"compare","dur":6.0,"title":"Mẹo","highlight":"NHỚ NHANH","left":{"head":"wait for","sub":"có người/vật chờ","ex":["wait for me","wait for a call"]},"right":{"head":"chỉ wait","sub":"không nói chờ gì","ex":["Please wait.","Wait a minute."]},"note":"Wait here. I'll wait for you."},
+  {"type":"quiz","dur":5.2,"title":"Thử","highlight":"1 CÂU","q":"We're waiting ____ Mom.","options":["to","for"],"answer":1,"reveal":2.8,"character":"assets/char_man.png"},
+  {"type":"cta","dur":4.6,"line1":"Luyện nói","highlight":"CÓ NGƯỜI SỬA","sub":"Skool Community và Group miễn phí của MEE","button":"LINK Ở CAPTION"}
+ ]
+}
