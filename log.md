@@ -27,3 +27,4 @@ Ghi chú lỗi đã gặp:
 - 08/12: plan sheet ghi 20h00, đã đổi thành 19h00. Quy tắc plan ghi "wait luôn cần for", đã sửa thành "chờ ai/cái gì thì wait for" (vì "Please wait." không cần for). Quiz dùng lựa chọn "to/for", tránh "on" vì "waiting on" vẫn đúng trong tiếng Anh Mỹ.
 | 15/12/2026 | I go to home → I go home (đúng plan) | mee_reel_go_home.mp4 | https://raw.githubusercontent.com/harryhaopham/mee-reels/main/mee_reel_go_home.mp4 | 6b211e9ccd457ad548a2cd41 / scheduled 15/12 19:00 | https://docs.google.com/document/d/1EBFFxKpUgNKnToYhZ4-KwydWQ_Z9GhvmanFZczu-pZo/edit (sheet hàng 48, No 48) |
 - 15/12: plan sheet ghi 20h00, đã đổi thành 19h00. Hàng đợi Buffer ngày 15/12 trống, không có draft.
+| 18/12/2026 | Say me the address → Tell me the address (đúng plan) | mee_reel_tell_me.mp4 | https://raw.githubusercontent.com/harryhaopham/mee-reels/main/mee_reel_tell_me.mp4 | (cập nhật sau) | (cập nhật sau) |
