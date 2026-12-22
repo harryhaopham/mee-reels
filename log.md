@@ -29,3 +29,5 @@ Ghi chú lỗi đã gặp:
 - 15/12: plan sheet ghi 20h00, đã đổi thành 19h00. Hàng đợi Buffer ngày 15/12 trống, không có draft.
 | 18/12/2026 | Say me the address → Tell me the address (đúng plan) | mee_reel_tell_me.mp4 | https://raw.githubusercontent.com/harryhaopham/mee-reels/main/mee_reel_tell_me.mp4 | 6b25132a88350640e9779eb6 / scheduled 18/12 19:00 | https://docs.google.com/document/d/1Cncd8fzVBIRLmLnvv5nqkQ85bmMxwerLiBY_4gXWGpU/edit (sheet hàng 52, No 51) |
 - 18/12: plan sheet ghi 20h00, đã đổi thành 19h00. Hàng đợi Buffer ngày 18/12 trống, không có draft.
+| 22/12/2026 | make a photo → take a photo (đúng plan) | mee_reel_take_photo.mp4 | https://raw.githubusercontent.com/harryhaopham/mee-reels/main/mee_reel_take_photo.mp4 | 6b2a5a49450091ed15013efa / scheduled 22/12 19:00 | https://docs.google.com/document/d/1L4Y3eo9pT590dJdsliEoy01_wxzGyH1RVFpjcq5EhXA/edit (sheet hàng 55, No 54) |
+- 22/12: plan sheet ghi 20h00, đã đổi thành 19h00. Hàng đợi Buffer ngày 22/12 trống, không có draft. CTA dòng 1 dùng "Luyện nói có người sửa ngay cùng MEE" (không còn nhắc Skool, theo skill từ 14/12).
