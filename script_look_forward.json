@@ -1,0 +1,13 @@
+{
+ "output": "mee_reel_look_forward.mp4",
+ "logo": "assets/logo_white.png",
+ "music": true,
+ "scenes": [
+  {"type":"hook","dur":3.4,"kicker":"Bạn có hay viết","title":"câu này","highlight":"KHÔNG?","quote":"I look forward to see you.","character":"assets/char_woman.png"},
+  {"type":"wrong","dur":4.6,"label":"NGHE LÀ BIẾT SAI","quote":"I look forward to see you.","strike":"see","note":"\"to\" ở đây là giới từ","sub":"Vậy nói sao?"},
+  {"type":"options","dur":5.8,"title":"Nói vậy mới","highlight":"ĐÚNG","items":["I look forward to seeing you","Looking forward to meeting you","Looking forward to it"],"note":"sau \"to\" này là V-ing hoặc danh từ"},
+  {"type":"compare","dur":6.0,"title":"Mẹo","highlight":"NHỚ NHANH","left":{"head":"want to","sub":"+ động từ","ex":["want to see","want to meet"]},"right":{"head":"forward to","sub":"+ V-ing","ex":["to seeing","to meeting"]},"note":"I want to see you. I look forward to seeing you."},
+  {"type":"quiz","dur":5.2,"title":"Thử","highlight":"1 CÂU","q":"I look forward to ____ from you.","options":["hear","hearing"],"answer":1,"reveal":2.8,"character":"assets/char_man.png"},
+  {"type":"cta","dur":4.6,"line1":"Theo dõi","highlight":"MEE NHA","sub":"Vào Group Facebook miễn phí của MEE","button":"LINK Ở CAPTION"}
+ ]
+}
